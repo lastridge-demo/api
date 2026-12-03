@@ -6,12 +6,12 @@
     "cdnAssets": false,
     "darkMode": true,
     "rateLimitV2": false,
-    "sessionRestore": true,
+    "sessionRestore": false,
     "taxPreview": false
   },
   "region": "us-west-2",
-  "replicas": 3,
+  "replicas": 6,
   "service": "api",
-  "timeoutMs": 700,
-  "version": "1.1498.5"
+  "timeoutMs": 800,
+  "version": "1.1499.0"
 }
