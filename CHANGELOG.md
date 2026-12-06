@@ -9262,3 +9262,4 @@
 - 1.1547.0: release: api 1.1547.0
 - 1.1547.1: chore(deps): bump http client
 - 1.1547.2: feat(ingest): batch inserts for /v1/ingest
+- 1.1547.3: fix(ingest): retry on 429 with jitter
