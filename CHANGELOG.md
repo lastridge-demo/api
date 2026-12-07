@@ -9417,3 +9417,4 @@
 - 1.1572.5: perf(routes): cache route table at boot
 - 1.1573.0: release: api 1.1573.0
 - 1.1573.1: chore(deps): bump http client
+- 1.1573.2: feat(ingest): batch inserts for /v1/ingest
