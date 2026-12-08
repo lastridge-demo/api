@@ -9533,3 +9533,4 @@
 - 1.1592.1: chore(deps): bump http client
 - 1.1592.2: feat(ingest): batch inserts for /v1/ingest
 - 1.1592.3: fix(ingest): retry on 429 with jitter
+- 1.1592.4: fix(ingest): retry on 429 with jitter (take 2)
