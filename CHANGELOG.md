@@ -9474,3 +9474,4 @@
 - 1.1582.2: feat(ingest): batch inserts for /v1/ingest
 - 1.1582.3: fix(ingest): retry on 429 with jitter
 - 1.1582.4: fix(ingest): retry on 429 with jitter (take 2)
+- 1.1582.5: perf(routes): cache route table at boot
