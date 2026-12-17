@@ -10412,3 +10412,4 @@
 - 1.1738.4: fix(ingest): retry on 429 with jitter (take 2)
 - 1.1738.5: perf(routes): cache route table at boot
 - 1.1739.0: release: api 1.1739.0
+- 1.1739.1: chore(deps): bump http client
