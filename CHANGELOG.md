@@ -10840,3 +10840,4 @@
 - 1.1810.0: release: api 1.1810.0
 - 1.1810.1: chore(deps): bump http client
 - 1.1810.2: feat(ingest): batch inserts for /v1/ingest
+- 1.1810.3: fix(ingest): retry on 429 with jitter
