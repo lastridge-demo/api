@@ -13,5 +13,5 @@
   "replicas": 3,
   "service": "api",
   "timeoutMs": 800,
-  "version": "1.1882.5"
+  "version": "1.1883.0"
 }
