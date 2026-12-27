@@ -11554,3 +11554,4 @@
 - 1.1929.0: release: api 1.1929.0
 - 1.1929.1: chore(deps): bump http client
 - 1.1929.2: feat(ingest): batch inserts for /v1/ingest
+- 1.1929.3: fix(ingest): retry on 429 with jitter
