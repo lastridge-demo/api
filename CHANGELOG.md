@@ -11818,3 +11818,4 @@
 - 1.1973.0: release: api 1.1973.0
 - 1.1973.1: perf(routes): cache route table at boot
 - 1.1974.0: release: api 1.1974.0
+- 1.1974.1: chore(deps): bump http client
