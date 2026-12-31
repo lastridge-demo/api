@@ -11979,3 +11979,4 @@
 - 1.2000.3: fix(ingest): retry on 429 with jitter
 - 1.2000.4: fix(ingest): retry on 429 with jitter (take 2)
 - 1.2000.5: perf(routes): cache route table at boot
+- 1.2001.0: release: api 1.2001.0
