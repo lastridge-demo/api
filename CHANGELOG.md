@@ -12095,3 +12095,4 @@
 - 1.2019.5: perf(routes): cache route table at boot
 - 1.2020.0: release: api 1.2020.0
 - 1.2020.1: chore(deps): bump http client
+- 1.2020.2: feat(ingest): batch inserts for /v1/ingest
