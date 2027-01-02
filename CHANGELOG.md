@@ -12099,3 +12099,4 @@
 - 1.2020.3: fix(ingest): retry on 429 with jitter
 - 1.2020.4: fix(ingest): retry on 429 with jitter (take 2)
 - 1.2020.5: perf(routes): cache route table at boot
+- 1.2021.0: release: api 1.2021.0
