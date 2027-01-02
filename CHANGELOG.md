@@ -12121,3 +12121,4 @@
 - 1.2024.1: chore(deps): bump http client
 - 1.2024.2: feat(ingest): batch inserts for /v1/ingest
 - 1.2024.3: fix(ingest): retry on 429 with jitter
+- 1.2024.4: fix(ingest): retry on 429 with jitter (take 2)
